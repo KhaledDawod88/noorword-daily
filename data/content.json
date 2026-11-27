@@ -1,0 +1,50 @@
+[
+  {
+    "word": "صبر",
+    "translit": "sabr",
+    "meaning": "patience",
+    "text_ar": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+    "text_en": "Indeed, Allah is with the patient.",
+    "ref": "Quran 2:153"
+  },
+  {
+    "word": "نور",
+    "translit": "nur",
+    "meaning": "light",
+    "text_ar": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+    "text_en": "Allah is the Light of the heavens and the earth.",
+    "ref": "Quran 24:35"
+  },
+  {
+    "word": "رحمة",
+    "translit": "rahma",
+    "meaning": "mercy",
+    "text_ar": "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ",
+    "text_en": "We have sent you only as a mercy to all the worlds.",
+    "ref": "Quran 21:107"
+  },
+  {
+    "word": "شكر",
+    "translit": "shukr",
+    "meaning": "gratitude",
+    "text_ar": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+    "text_en": "If you are grateful, I will surely give you more.",
+    "ref": "Quran 14:7"
+  },
+  {
+    "word": "سلام",
+    "translit": "salam",
+    "meaning": "peace",
+    "text_ar": "سَلَامٌ قَوْلًا مِّن رَّبٍّ رَّحِيمٍ",
+    "text_en": "Peace, a word from a Merciful Lord.",
+    "ref": "Quran 36:58"
+  },
+  {
+    "word": "كلمة",
+    "translit": "kalima",
+    "meaning": "a word",
+    "text_ar": "الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+    "text_en": "A good word is charity.",
+    "ref": "Hadith: Bukhari and Muslim"
+  }
+]
